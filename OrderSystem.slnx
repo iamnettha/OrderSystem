@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Order.Domain.Tests/Order.Domain.Tests.csproj" />
+  <Project Path="Order.Domain/Order.Domain.csproj" />
+</Solution>
